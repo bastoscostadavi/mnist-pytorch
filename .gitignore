@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.env
+
+# OS cruft
+.DS_Store
+
+# Checkpoints / model weights
+checkpoints/
+*.pt
+*.pth
+
+# Local datasets
+data/
+
+# Matplotlib cache
+.mplconfig/
