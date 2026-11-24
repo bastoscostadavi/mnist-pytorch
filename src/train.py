@@ -81,7 +81,7 @@ def main():
     parser.add_argument("--batch-size", type=int, default=64)
     parser.add_argument("--lr", type=float, default=1e-3)
     parser.add_argument("--device", type=str, default=None, help="cpu | mps | cuda")
-    parser.add_argument("--save-path", type=str, default="checkpoints/mnist_mlp.pt")
+    parser.add_argument("--save-path", type=str, default="checkpoints/mnist_cnn.pt")
     args = parser.parse_args()
 
     device = get_device(args.device)
